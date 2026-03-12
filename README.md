@@ -104,7 +104,7 @@ GPA: **3.54 / 4.0**
 https://www.linkedin.com/in/moiz-nadeem-ab7664319/
 
 💻 GitHub
-https://github.com/Moiz-coder26
+https://github.com/Moiz-Nadeem-dev
 
 📍 Location
 Pakistan
