@@ -31,7 +31,7 @@ I enjoy solving real-world problems with code and continuously improving my skil
 # 📊 Impact by Numbers
 
 • 30+ Websites Developed
-• 3+ Years Development Experience
+• 4+ Years Development Experience
 • 20+ Client Projects Completed
 • Multiple WordPress Custom Solutions Delivered
 
@@ -41,7 +41,7 @@ I enjoy solving real-world problems with code and continuously improving my skil
 
 ## Frontend Development
 
-HTML5 • CSS3 • JavaScript • React.js • jQuery • AJAX
+HTML5 • CSS3 • JavaScript • React.js • jQuery • AJAX • TypeScript
 
 ## Backend Development
 
