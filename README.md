@@ -101,7 +101,7 @@ GPA: **3.54 / 4.0**
 [moiz.devmail@gmail.com](mailto:moiz.devmail@gmail.com)
 
 💼 LinkedIn
-https://www.linkedin.com/in/moiz-nadeem-ab7664319/
+https://www.linkedin.com/in/moiz-nadeem-dev/
 
 💻 GitHub
 https://github.com/Moiz-Nadeem-dev
