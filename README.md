@@ -1,59 +1,49 @@
 <h1 align="center">Hi 👋, I'm Moiz Nadeem</h1>
-<h3 align="center">Full Stack Web Developer | React | PHP | WordPress</h3>
+<h3 align="center">Full Stack Developer | React, TypeScript, Node.js, Laravel | AI-Powered Web Apps & Interactive UI</h3>
 
 <p align="center">
-Building modern web applications, scalable systems, and performance-focused digital experiences.
+I build complete web products, from database design to deployment. Open to remote full-stack roles.
 </p>
+
+---
+
+# 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Aspire Edu](https://aspireedu.vercel.app)** | Multi-tenant school management SaaS with five role-based portals | React, TypeScript, Node.js, PostgreSQL, MySQL |
+| **[FileBuddy](https://www.filebuddy.info/)** | Free platform with 43 PDF and image tools | React, TypeScript, Laravel, PostgreSQL, Redis, Docker |
+| **[LeadFlow AI](https://leadflow-ai.moiz-devmail.workers.dev)** | CRM with a lead pipeline, automations and an AI assistant | React, Cloudflare Workers, Supabase, Gemini |
+| **[Reservation Agent](https://olive-ember-agent.moiz-devmail.workers.dev)** | Demo agent that books tables by voice or text | Python, FastAPI, Cloudflare |
+| **[3D Automation Builder](https://moiz-automation.moiz-devmail.workers.dev)** | Turns a task description into automation steps for n8n | Three.js, Cloudflare Workers AI |
+| **[PhysCalc](https://physcalc.lovable.app)** | 10 interactive physics experiments | React, TypeScript, Framer Motion |
+
+The source code for these projects is private. I'm happy to walk through it in an interview.
 
 ---
 
 # 👨‍💻 About Me
 
-I am a **Full Stack Web Developer** with strong expertise in modern frontend technologies and backend systems. I specialize in building **responsive, scalable, and high-performance web applications**.
-
-Currently working as a **Full Stack Developer**, I develop dynamic applications using **React, PHP, and modern web technologies** while integrating APIs and creating seamless user experiences.
-
-I enjoy solving real-world problems with code and continuously improving my skills in **modern web development and system architecture**.
-
----
-
-# 🚀 What I Actually Do
-
-✔ Build **modern responsive web applications**
-✔ Develop **React Single Page Applications (SPA)**
-✔ Convert **UI/UX designs into production-ready websites**
-✔ Develop **custom WordPress themes & plugins**
-✔ Integrate **REST APIs and third-party services**
-✔ Optimize websites for **speed, SEO, and performance**
+- Full Stack Developer at The Websters, promoted from intern in 10 months
+- 4+ years of web development experience
+- I use AI coding tools to deliver faster, and I review and test the code
+- Computational Physics graduate
 
 ---
 
-# 📊 Impact by Numbers
+# 🛠 Tech Stack
 
-• 30+ Websites Developed
-• 4+ Years Development Experience
-• 20+ Client Projects Completed
-• Multiple WordPress Custom Solutions Delivered
+**Frontend:** React • Next.js • TypeScript • JavaScript • Tailwind CSS • Redux • Zustand
 
----
+**Animation & 3D:** Framer Motion • Three.js • React Three Fiber
 
-# 🛠 Tech Stack & Tools
+**Backend:** Node.js • PHP • Laravel • Python (FastAPI) • REST APIs
 
-## Frontend Development
+**Data:** PostgreSQL • MySQL • Supabase • Redis
 
-HTML5 • CSS3 • JavaScript • React.js • jQuery • AJAX • TypeScript
+**AI & Automation:** Gemini API • OpenAI API • Cloudflare Workers AI • n8n
 
-## Backend Development
-
-PHP • MySQL • REST APIs
-
-## CMS
-
-WordPress (Custom Themes & Plugins)
-
-## Tools & Workflow
-
-Git • GitHub • API Integration • Responsive Design
+**Tools:** Git • Docker • Nginx • Playwright • Vercel • Cloudflare • WordPress
 
 ---
 
@@ -72,7 +62,7 @@ Git • GitHub • API Integration • Responsive Design
 
 **Oct 2024 – Present** | Full-time, On-site
 
-• Built Aspire Edu, a multi-tenant school management SaaS
+• Translating UI/UX designs into responsive web applications
 • Building single-page applications, reusable components and REST API integrations with React, TypeScript, PHP and MySQL
 
 ---
@@ -105,32 +95,10 @@ Git • GitHub • API Integration • Responsive Design
 
 # 🎓 Education
 
-**Bachelor in Computational Physics**
-University of Okara
-GPA: **3.54 / 4.0**
+**BS Computational Physics**, University of Okara (2020 – 2024), CGPA 3.54
 
 ---
 
 # 🌐 Connect With Me
 
-📧 Email
-[moiz.devmail@gmail.com](mailto:moiz.devmail@gmail.com)
-
-💼 LinkedIn
-https://www.linkedin.com/in/moiz-nadeem-dev/
-
-💻 GitHub
-https://github.com/Moiz-Nadeem-dev
-
-📍 Location
-Pakistan
-
----
-
-# 💡 Quote
-
-> “Great software is built with clean code, strong architecture, and continuous learning.”
-
----
-
-⭐ *Always open to collaboration, freelance work, and exciting development opportunities.*
+📧 [moiz.devmail@gmail.com](mailto:moiz.devmail@gmail.com) • 💼 [LinkedIn](https://www.linkedin.com/in/moiz-nadeem-dev/) • 📍 Pakistan, open to remote
