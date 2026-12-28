@@ -59,31 +59,47 @@ Git • GitHub • API Integration • Responsive Design
 
 # 💼 Work Experience
 
+## Founder & Full Stack Developer — FileBuddy
+
+**Nov 2026 – Present** | Self-employed, Remote | [filebuddy.info](https://www.filebuddy.info/)
+
+• Built and run a free online platform with 43 PDF and image tools
+• React, TypeScript and Vite frontend with a Laravel 12 API, PostgreSQL and Redis queues
+
+---
+
 ## Full Stack Developer — The Websters
 
-**2024 – Present**
+**Oct 2024 – Present** | Full-time, On-site
 
-• Developing high-performance responsive applications
-• Building React-based SPA systems using React Router
-• Integrating APIs for real-time data systems
-
----
-
-## Junior Developer — Freelance
-
-**2022 – Present**
-
-• Building responsive websites for clients
-• Converting UI designs into fully functional web apps
+• Built Aspire Edu, a multi-tenant school management SaaS
+• Building single-page applications, reusable components and REST API integrations with React, TypeScript, PHP and MySQL
 
 ---
 
-## WordPress Developer
+## Web Development Intern — The Websters
 
-**2020 – 2022**
+**Dec 2023 – Sep 2024** | Internship, On-site
 
-• Developed custom WordPress themes and plugins
-• Built e-commerce websites with payment gateway integration
+• Developed backend functionality and business logic using PHP and MySQL
+• Integrated AI-powered features and third-party services into client applications
+
+---
+
+## Freelance Web & WordPress Developer
+
+**Jan 2022 – Sep 2023** | Remote
+
+• Delivered mobile-first websites, custom WordPress themes and e-commerce stores with payment gateway integrations
+• Converted UI/UX designs into responsive, fully functional websites
+
+---
+
+## E-commerce Operations Specialist — Self-employed
+
+**Apr 2021 – Dec 2021**
+
+• Ran an online dropshipping store: product listings, supplier inventory and order processing
 
 ---
 
