@@ -13,12 +13,13 @@ I build complete web products, from database design to deployment. Open to remot
 |---|---|---|
 | **[Aspire Edu](https://aspireedu.vercel.app)** | Multi-tenant school management SaaS with five role-based portals | React, TypeScript, Node.js, PostgreSQL, MySQL |
 | **[FileBuddy](https://www.filebuddy.info/)** | Free platform with 43 PDF and image tools | React, TypeScript, Laravel, PostgreSQL, Redis, Docker |
+| **[DocuFlow AI](https://docuflow-ai-app.pages.dev)** ([code](https://github.com/Moiz-Nadeem-dev/docuflow-ai)) | Extracts data from invoices and receipts, checks the totals and finds duplicates | React, TypeScript, Cloudflare Workers, Supabase, Gemini |
 | **[LeadFlow AI](https://leadflow-ai.moiz-devmail.workers.dev)** | CRM with a lead pipeline, automations and an AI assistant | React, Cloudflare Workers, Supabase, Gemini |
 | **[Reservation Agent](https://olive-ember-agent.moiz-devmail.workers.dev)** | Demo agent that books tables by voice or text | Python, FastAPI, Cloudflare |
 | **[3D Automation Builder](https://moiz-automation.moiz-devmail.workers.dev)** | Turns a task description into automation steps for n8n | Three.js, Cloudflare Workers AI |
 | **[PhysCalc](https://physcalc.lovable.app)** | 10 interactive physics experiments | React, TypeScript, Framer Motion |
 
-The source code for these projects is private. I'm happy to walk through it in an interview.
+The source code for DocuFlow AI is public. The other projects are private. I'm happy to walk through them in an interview.
 
 ---
 
